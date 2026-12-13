@@ -1,16 +1,11 @@
 # Future-Diary-13th-Diary-Owner-EN-Patch
-English patch for the PSP Game Future Diary: the 13th Diary Owner RE:WRITE.
-==========================================================================
- MIRAI NIKKI: 13-NINME NO NIKKI SHOYUUSHA RE:WRITE
- English Translation Patch - v1.0
-==========================================================================
 
-  Game        : Mirai Nikki: 13-ninme no Nikki Shoyuusha Re:Write (PSP)
-  Region      : Japan
-  Game ID     : ULJM06052
-  Patch by    : Desi (Sunniedesi)
-  Release date: 13/12/2026
-  Patch file  : Mirai_Nikki_ReWrite_EN_v1.0.xdelta
+  - Game        : Mirai Nikki: 13-ninme no Nikki Shoyuusha Re:Write (PSP)
+  - Region      : Japan
+  - Game ID     : ULJM06052
+  - Patch by    : Desi (Sunniedesi)
+  - Release date: 13/12/2026
+  - Patch file  : Mirai_Nikki_ReWrite_EN_v1.0.xdelta
 
 
 --------------------------------------------------------------------------
@@ -52,14 +47,12 @@ check that your ISO has these values.
 
 ORIGINAL ISO (the file you must start from):
 
-  Name  : Mirai Nikki - 13-ninme no Nikki Shoyuusha Re-Write (Japan)
-          (v1.02).iso
-          (Your file name may be different. Only the numbers matter.)
-  Size  : 682098688 bytes (about 650 MiB)
-  CRC-32: 1C9CD50D
-  MD5   : 9bedd37869f46a0567d574dd16984082
-  SHA-1 : 77ff148880fe548af1612568e86ac33b141429a7
-  SHA-256: dc304b25f481568fb303f007c6702ec7d39010c0b7406a49d9d7566c82c0f285
+  - Name  : Mirai Nikki - 13-ninme no Nikki Shoyuusha Re-Write (Japan) (v1.02).iso
+  - Size  : 682098688 bytes (about 650 MiB)
+  - CRC-32: 1C9CD50D
+  - MD5   : 9bedd37869f46a0567d574dd16984082
+  - SHA-1 : 77ff148880fe548af1612568e86ac33b141429a7
+  - SHA-256: dc304b25f481568fb303f007c6702ec7d39010c0b7406a49d9d7566c82c0f285
 
 How to see your checksums on Windows:
 
@@ -103,11 +96,11 @@ failed," your ISO is not the right one.
 
 Your patched ISO should have these values:
 
-  Size  : 604368896 bytes (about 576 MiB)
-  CRC-32: 197A7DE5
-  MD5   : 1171ee641a3c13a5849113064873ed30
-  SHA-1 : b5993a73c7971863c7bf22771727a821563a128d
-  SHA-256: e5a4bd23a43d902633123d876c1dcb317257f37e1b685e43a3ecf668d6ff2918
+  - Size  : 604368896 bytes (about 576 MiB)
+  - CRC-32: 197A7DE5
+  - MD5   : 1171ee641a3c13a5849113064873ed30
+  - SHA-1 : b5993a73c7971863c7bf22771727a821563a128d
+  - SHA-256: e5a4bd23a43d902633123d876c1dcb317257f37e1b685e43a3ecf668d6ff2918
 
 If the values do not match, patch again from a clean copy of the
 original ISO.
